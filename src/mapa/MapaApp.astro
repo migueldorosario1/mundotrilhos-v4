@@ -3,6 +3,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import ApoieSlot from './ApoieSlot.astro';
 import { getMapaI18n, type MapaLang } from './i18n';
 import type { FonteCitada, RelatedBlogPost, SistemaRegistro } from './types';
+import { contarPaisesOnu } from './paises';
 
 interface Props {
 	lang?: MapaLang;
@@ -432,6 +433,9 @@ for (const s of sistemasOperacionais) {
 	}
 }
 const activeCountries = Object.keys(countryCounts);
+// Número de países para o resumo do diretório: membros da ONU únicos (combinações quebradas,
+// ilhas/regiões no país-mãe, sem territórios). `activeCountries` continua sendo a lista de rótulos do menu.
+const paisesOnuCount = contarPaisesOnu(sistemasOperacionais);
 
 type RegionKey =
 	| 'brasil'
@@ -999,7 +1003,7 @@ const payloadClient = JSON.stringify({
 	{isHome ? (
 		<details class="mapa-home-accordion">
 			<summary class="mapa-home-summary">
-				<span>📋 {t.directory.title} ({sistemasOperacionais.length} sistemas em operação · {activeCountries.length} países · 6 modalidades) e metodologia</span>
+				<span>📋 {t.directory.title} ({sistemasOperacionais.length} sistemas em operação · {paisesOnuCount} países · 6 modalidades) e metodologia</span>
 				<a href="/mapa" class="mapa-home-full-link">Abrir página dedicada do Mapa →</a>
 			</summary>
 			<section class="mapa-directory" aria-labelledby="dir-heading">
