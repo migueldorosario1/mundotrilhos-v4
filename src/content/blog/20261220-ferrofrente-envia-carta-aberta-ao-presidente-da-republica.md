@@ -2,7 +2,7 @@
 title: "FerroFrente envia carta aberta ao presidente da República"
 description: "Documento assinado por José Manoel Ferreira Gonçalves, presidente da FerroFrente, defende o modelo horizontal de concessão, o direito de passagem e uma segurança ferroviária especializada."
 pubDate: "2026-12-20"
-heroImage: "/hero/ferrofrente-envia-carta-aberta-ao-presidente-da-republica.jpg"
+heroImage: "https://www.ocafezinho.com/wp-content/uploads/2026/12/trilhos-ferrovia-curitiba-wilfredor-2025.jpg"
 hero_credit: "Wilfredo Rodríguez (Wilfredor)/Wikimedia Commons"
 hero_legenda: "Vagões de carga enferrujados e um antigo carro de passageiros parados em desvios junto a um galpão ferroviário, na linha Curitiba–Paranaguá, em Curitiba (PR), em outubro de 2025"
 hero_license: "public-domain"
