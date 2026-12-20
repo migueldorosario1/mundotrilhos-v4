@@ -1,6 +1,6 @@
 ---
 interface Props {
-	current: 'ocafezinho' | 'riocarta' | 'gsn' | 'mundotrilhos' | 'aiatolah' | 'mapario';
+	current: 'ocafezinho' | 'riocarta' | 'gsn' | 'mundotrilhos' | 'aiatolah' | 'mapario' | 'discoverbrazil' | 'mokareader';
 }
 const { current } = Astro.props;
 
@@ -11,6 +11,8 @@ const sites = [
 	{ key: 'mundotrilhos', label: 'Mundo Trilhos', url: 'https://www.mundotrilhos.com/' },
 	{ key: 'aiatolah', label: 'Aiatolá News', url: 'https://aiatolah.com/' },
 	{ key: 'mapario', label: 'Mapa Rio', url: 'https://mapario.com.br/' },
+	{ key: 'discoverbrazil', label: 'Discover Brazil', url: 'https://www.discoverbrazil.news/' },
+	{ key: 'mokareader', label: 'Moka Reader', url: 'https://www.mokareader.com/' },
 ];
 ---
 
@@ -88,17 +90,17 @@ const sites = [
 		z-index: 1050;
 	}
 	.cmg-group-bar-inner {
-		max-width: 1200px;
+		max-width: 1240px;
 		margin: 0 auto;
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		gap: 12px;
+		gap: 10px;
 	}
 	.cmg-group-brands {
 		display: flex;
 		align-items: center;
-		gap: 8px;
+		gap: 7px;
 		flex-wrap: wrap;
 	}
 	.cmg-gb-lead {
@@ -121,7 +123,7 @@ const sites = [
 		color: rgba(244, 239, 234, 0.86);
 		text-decoration: none;
 		font-weight: 700;
-		padding: 2px 7px;
+		padding: 2px 6px;
 		border-radius: 4px;
 		transition: all 0.15s;
 		white-space: nowrap;
